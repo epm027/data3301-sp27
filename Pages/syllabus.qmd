@@ -19,8 +19,8 @@ Please feel free to refer to as "Dr. Ethan."
 
 |   | **Lecture** | **Lab** |
 |:----------------------:|:----------------------:|:----------------------:|
-| **S01/S02** | **S01:** MW 3 - 4:20 pm in 010-0225 | **S02:** MW 3 - 4:20 pm in 038-122 |
-| **S03/S04** | **S03:** MW 4:30 - 5:20 pm in 010-0225 | **S04:** MW 4:30 - 5:20 pm in 038-122 |
+| **S01/S02** | **S01:** MW 3 - 4:20 pm in 010-0225 | **S02:** TR 3 - 4:20 pm in 038-122 |
+| **S03/S04** | **S03:** MW 4:30 - 5:20 pm in 010-0225 | **S04:** TR 4:30 - 5:20 pm in 038-122 |
 
 ::: callout-caution
 ## Important
@@ -74,6 +74,7 @@ Because data science is a fairly broad field, there isn't a single textbook I fe
 
 - [***Veridical Data Science***](https://vdsbook.com/){target="_blank"}, by Bin Yu and Rebecca Barter
 - [***Learning Data Science***](https://learningds.org/intro.html){target="_blank"}, by Sam Lau, Joey Gonzalez, and Deb Nolan
+- [***Principles of Data Science***](https://github.com/dlsun/pods){target="_blank"}, by Dennis Sun
 - [***Modern Data Science with R***](https://mdsr-book.github.io/mdsr3e/){target="_blank"}, by Benjamin S. Bauer, Daniel T. Kaplan, and Nicholas J. Horton
 
 I will also periodically assign papers as readings; these will be linked from our course calendar.
