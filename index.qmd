@@ -6,18 +6,6 @@ fontsize: 14pt
 
 Welcome to the course site for DATA 3301 at Cal Poly, with Dr. Ethan P. Marzban! This page contains information for Sections S01/S02 and S03/S04, from Spring 2027.
 
-
-## {{< fa chalkboard-user >}} Instructor
-
-| [**name:**]{.smallcaps} | Dr. Ethan P. Marzban (he/him) |
-|-----------------------------------:|:-----------------------------------|
-| [**email:**]{.smallcaps} | [emarzban\@calpoly.edu](mailto:emarzban@calpoly.edu) |
-| [**office:**]{.smallcaps} | 025-111 |
-| [**office hours:**]{.smallcaps} | TR 10 - 10:50am (in my office) and W 10 - 10:50am (over Zoom) |
-
-Feel free to refer to me as "Dr. Marzban-" you can also refer to me as "Doc" or "Prof," if you prefer. Please see below for email policies.
-
-
 ## {{< fa building-columns >}} Lecture/Lab Information
 
 |   | **Lecture** | **Lab** |
