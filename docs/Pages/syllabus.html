@@ -2,17 +2,23 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.32">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
 <title>DATA 3301: Introduction to Data Science – DATA 3301</title>
 <style>
-code{white-space: pre-wrap;}
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-37eea08aefeeee20ff55810ff984fec1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-5eedfb97c0d379d1a143afbf89f85812.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-33c152d5a0e4ef26d2ca23cf908e25b0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -95,11 +101,11 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text"><i class="fa-solid fa-house" aria-label="house"></i> Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="../Pages/syllabus.html" aria-current="page"> 
+    <a class="nav-link" href="../index.html#syllabus"> 
 <span class="menu-text"><i class="fa-solid fa-circle-info" aria-label="circle-info"></i> Syllabus</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="../Pages/calendar.html"> 
+    <a class="nav-link" href="../index.html#calendar"> 
 <span class="menu-text"><i class="fa-solid fa-calendar" aria-label="calendar"></i> Calendar</span></a>
   </li>  
 </ul>
@@ -120,25 +126,25 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#course-syllabus" id="toc-course-syllabus" class="nav-link active" data-scroll-target="#course-syllabus">Course Syllabus</a>
   <ul class="collapse">
-  <li><a href="#instructor" id="toc-instructor" class="nav-link" data-scroll-target="#instructor"><i class="fa-solid fa-chalkboard-user" aria-label="chalkboard-user"></i> Instructor</a></li>
-  <li><a href="#lecturelab-information" id="toc-lecturelab-information" class="nav-link" data-scroll-target="#lecturelab-information"><i class="fa-solid fa-building-columns" aria-label="building-columns"></i> Lecture/Lab Information</a></li>
-  <li><a href="#course-information" id="toc-course-information" class="nav-link" data-scroll-target="#course-information"><i class="fa-solid fa-map" aria-label="map"></i> Course Information</a>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206368616c6b626f6172642d75736572203e7d7d-instructor" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206368616c6b626f6172642d75736572203e7d7d-instructor" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206368616c6b626f6172642d75736572203e7d7d-instructor"><i class="fa-solid fa-chalkboard-user" aria-label="chalkboard-user"></i> Instructor</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206275696c64696e672d636f6c756d6e73203e7d7d-lecturelab-information" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206275696c64696e672d636f6c756d6e73203e7d7d-lecturelab-information" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206275696c64696e672d636f6c756d6e73203e7d7d-lecturelab-information"><i class="fa-solid fa-building-columns" aria-label="building-columns"></i> Lecture/Lab Information</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6170203e7d7d-course-information" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6170203e7d7d-course-information" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6170203e7d7d-course-information"><i class="fa-solid fa-map" aria-label="map"></i> Course Information</a>
   <ul class="collapse">
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning Objectives</a></li>
   </ul></li>
-  <li><a href="#textbooks" id="toc-textbooks" class="nav-link" data-scroll-target="#textbooks"><i class="fa-solid fa-book-open" aria-label="book-open"></i> Textbooks</a></li>
-  <li><a href="#assessments" id="toc-assessments" class="nav-link" data-scroll-target="#assessments"><i class="fa-solid fa-folder-open" aria-label="folder-open"></i> Assessments</a></li>
-  <li><a href="#final-course-grades" id="toc-final-course-grades" class="nav-link" data-scroll-target="#final-course-grades"><i class="fa-solid fa-percent" aria-label="percent"></i> Final Course Grades</a></li>
-  <li><a href="#policies" id="toc-policies" class="nav-link" data-scroll-target="#policies"><i class="fa-solid fa-gavel" aria-label="gavel"></i> Policies</a>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b2d6f70656e203e7d7d-textbooks" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b2d6f70656e203e7d7d-textbooks" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b2d6f70656e203e7d7d-textbooks"><i class="fa-solid fa-book-open" aria-label="book-open"></i> Textbooks</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120666f6c6465722d6f70656e203e7d7d-assessments" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120666f6c6465722d6f70656e203e7d7d-assessments" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120666f6c6465722d6f70656e203e7d7d-assessments"><i class="fa-solid fa-folder-open" aria-label="folder-open"></i> Assessments</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070657263656e74203e7d7d-final-course-grades" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070657263656e74203e7d7d-final-course-grades" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070657263656e74203e7d7d-final-course-grades"><i class="fa-solid fa-percent" aria-label="percent"></i> Final Course Grades</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120676176656c203e7d7d-policies" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120676176656c203e7d7d-policies" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120676176656c203e7d7d-policies"><i class="fa-solid fa-gavel" aria-label="gavel"></i> Policies</a>
   <ul class="collapse">
   <li><a href="#late-submissions-life-happens" id="toc-late-submissions-life-happens" class="nav-link" data-scroll-target="#late-submissions-life-happens">Late Submissions / Life Happens</a></li>
   <li><a href="#communication" id="toc-communication" class="nav-link" data-scroll-target="#communication">Communication</a></li>
   <li><a href="#collaboration-and-academic-integrity" id="toc-collaboration-and-academic-integrity" class="nav-link" data-scroll-target="#collaboration-and-academic-integrity">Collaboration and Academic Integrity</a></li>
   <li><a href="#ai-policy" id="toc-ai-policy" class="nav-link" data-scroll-target="#ai-policy">AI Policy</a></li>
   </ul></li>
-  <li><a href="#disability-resource-center-drc" id="toc-disability-resource-center-drc" class="nav-link" data-scroll-target="#disability-resource-center-drc"><i class="fa-solid fa-clock" aria-label="clock"></i> Disability Resource Center (DRC)</a></li>
-  <li><a href="#technology-needs" id="toc-technology-needs" class="nav-link" data-scroll-target="#technology-needs"><i class="fa-solid fa-computer" aria-label="computer"></i> Technology Needs</a></li>
-  <li><a href="#disclaimers" id="toc-disclaimers" class="nav-link" data-scroll-target="#disclaimers"><i class="fa-solid fa-star" aria-label="star"></i> Disclaimers</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b203e7d7d-disability-resource-center-drc" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b203e7d7d-disability-resource-center-drc" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b203e7d7d-disability-resource-center-drc"><i class="fa-solid fa-clock" aria-label="clock"></i> Disability Resource Center (DRC)</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6d7075746572203e7d7d-technology-needs" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6d7075746572203e7d7d-technology-needs" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6d7075746572203e7d7d-technology-needs"><i class="fa-solid fa-computer" aria-label="computer"></i> Technology Needs</a></li>
+  <li><a href="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612073746172203e7d7d-disclaimers" id="toc-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612073746172203e7d7d-disclaimers" class="nav-link" data-scroll-target="#b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612073746172203e7d7d-disclaimers"><i class="fa-solid fa-star" aria-label="star"></i> Disclaimers</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -168,8 +174,8 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="course-syllabus" class="level1">
 <h1>Course Syllabus</h1>
-<section id="instructor" class="level2">
-<h2 class="anchored" data-anchor-id="instructor"><i class="fa-solid fa-chalkboard-user" aria-label="chalkboard-user"></i> Instructor</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206368616c6b626f6172642d75736572203e7d7d-instructor" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206368616c6b626f6172642d75736572203e7d7d-instructor"><i class="fa-solid fa-chalkboard-user" aria-label="chalkboard-user"></i> Instructor</h2>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -190,8 +196,8 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <p>Please feel free to refer to as “Dr.&nbsp;Ethan.”</p>
 </section>
-<section id="lecturelab-information" class="level2">
-<h2 class="anchored" data-anchor-id="lecturelab-information"><i class="fa-solid fa-building-columns" aria-label="building-columns"></i> Lecture/Lab Information</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206275696c64696e672d636f6c756d6e73203e7d7d-lecturelab-information" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206275696c64696e672d636f6c756d6e73203e7d7d-lecturelab-information"><i class="fa-solid fa-building-columns" aria-label="building-columns"></i> Lecture/Lab Information</h2>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -224,7 +230,7 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Caution</span>Important
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -241,8 +247,8 @@ Important
 </div>
 </div>
 </section>
-<section id="course-information" class="level2">
-<h2 class="anchored" data-anchor-id="course-information"><i class="fa-solid fa-map" aria-label="map"></i> Course Information</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6170203e7d7d-course-information" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6170203e7d7d-course-information"><i class="fa-solid fa-map" aria-label="map"></i> Course Information</h2>
 <p>The course description for DATA 3301, taken from the <a href="https://catalog.calpoly.edu/science-mathematics/statistics/#courseinventory" target="_blank">official course catalog</a> is:</p>
 <blockquote class="blockquote">
 <p>Introduction to the field of data science and associated tools and libraries. Algorithmic machine learning and modeling, types of data, data wrangling, data summary, validating and analyzing results, visualization, and applications of data science. 3 lectures, 1 laboratory. Formerly DATA 301.</p>
@@ -268,8 +274,8 @@ Important
 </ul>
 </section>
 </section>
-<section id="textbooks" class="level2">
-<h2 class="anchored" data-anchor-id="textbooks"><i class="fa-solid fa-book-open" aria-label="book-open"></i> Textbooks</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b2d6f70656e203e7d7d-textbooks" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120626f6f6b2d6f70656e203e7d7d-textbooks"><i class="fa-solid fa-book-open" aria-label="book-open"></i> Textbooks</h2>
 <p>Because data science is a fairly broad field, there isn’t a single textbook I feel encompasses everything I’d like to cover this semester. As such, I will periodically assign reading from the following open-source textbooks:</p>
 <ul>
 <li><a href="https://vdsbook.com/" target="_blank"><strong><em>Veridical Data Science</em></strong></a>, by Bin Yu and Rebecca Barter</li>
@@ -284,7 +290,7 @@ Important
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+<span class="screen-reader-only">Note</span>Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -292,8 +298,8 @@ Note
 </div>
 </div>
 </section>
-<section id="assessments" class="level2">
-<h2 class="anchored" data-anchor-id="assessments"><i class="fa-solid fa-folder-open" aria-label="folder-open"></i> Assessments</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120666f6c6465722d6f70656e203e7d7d-assessments" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120666f6c6465722d6f70656e203e7d7d-assessments"><i class="fa-solid fa-folder-open" aria-label="folder-open"></i> Assessments</h2>
 <p>I believe that learning data science is like learning a foreign language - the best and most effective way to learn is through repeated, daily exposure to the material. To that end, I like to structure my courses to include several smaller-stakes assessments (as opposed to fewer larger-stakes assessments). At first, it may seem a little overwhelming having so many different tasks - but, I hope you will soon see that each component is designed to be relatively short and to, again, foster daily exposure to the material.</p>
 <ul>
 <li><i class="fa-solid fa-code" aria-label="code"></i> <strong>Lab Assignments:</strong> every Tuesday and Thursday we’ll meet in a <strong>lab</strong> setting. Each lab will have an associated <strong>Lab Assignment</strong>, which you must turn in by the <strong>end of the day (11:59 pm)</strong>.
@@ -312,7 +318,7 @@ Note
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<strong>Exam Dates</strong>
+<span class="screen-reader-only">Important</span><strong>Exam Dates</strong>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -332,8 +338,8 @@ Note
 </ul></li>
 </ul>
 </section>
-<section id="final-course-grades" class="level2">
-<h2 class="anchored" data-anchor-id="final-course-grades"><i class="fa-solid fa-percent" aria-label="percent"></i> Final Course Grades</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070657263656e74203e7d7d-final-course-grades" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612070657263656e74203e7d7d-final-course-grades"><i class="fa-solid fa-percent" aria-label="percent"></i> Final Course Grades</h2>
 <p>Your final grade in the course will be computed according to the following scheme:</p>
 <table class="caption-top table">
 <thead>
@@ -455,8 +461,8 @@ Note
 </div>
 <p>I have elected to adopt an uncurved grading scheme to eliminate any sense of “competition” among students; I highly encourage you all to collaborate with and uplift each other. Having said that, I will certainly consider adjusting the cutoffs at the end of the semester if necessary.</p>
 </section>
-<section id="policies" class="level2">
-<h2 class="anchored" data-anchor-id="policies"><i class="fa-solid fa-gavel" aria-label="gavel"></i> Policies</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120676176656c203e7d7d-policies" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120676176656c203e7d7d-policies"><i class="fa-solid fa-gavel" aria-label="gavel"></i> Policies</h2>
 <section id="late-submissions-life-happens" class="level3">
 <h3 class="anchored" data-anchor-id="late-submissions-life-happens">Late Submissions / Life Happens</h3>
 <p>I understand that life happens! However, to keep the course flowing at a steady pace, <strong>I am unable to accept late submissions for any reason</strong>. Instead, I offer a so-called <strong>“Life Happens” policy,</strong> where:</p>
@@ -472,7 +478,7 @@ Note
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+<span class="screen-reader-only">Note</span>Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -527,7 +533,7 @@ Note
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<strong>Important</strong>
+<span class="screen-reader-only">Caution</span><strong>Important</strong>
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -536,17 +542,17 @@ Note
 </div>
 </section>
 </section>
-<section id="disability-resource-center-drc" class="level2">
-<h2 class="anchored" data-anchor-id="disability-resource-center-drc"><i class="fa-solid fa-clock" aria-label="clock"></i> Disability Resource Center (DRC)</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b203e7d7d-disability-resource-center-drc" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636c6f636b203e7d7d-disability-resource-center-drc"><i class="fa-solid fa-clock" aria-label="clock"></i> Disability Resource Center (DRC)</h2>
 <p>If you have a disability, or otherwise require accommodations for this course, please reach out to the Disability Resource Center (DRC) ASAP to ensure your request(s) for accommodation can be processed. I ask that all requests be logged at least a week in advance, to ensure the system enough time to process. Please note that I cannot grant any requests for accommodations unless they come to me from the DRC directly.</p>
 <p>As a reminder: in addition to submitting a general accommodation letter (which I recommend getting submitted within the first week of the semester), you must submit separate requests for all individual assessments (exams, etc.) through the Accommodate portal. Please contact your Primary Access Specialist if you have further questions about that.</p>
 </section>
-<section id="technology-needs" class="level2">
-<h2 class="anchored" data-anchor-id="technology-needs"><i class="fa-solid fa-computer" aria-label="computer"></i> Technology Needs</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6d7075746572203e7d7d-technology-needs" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120636f6d7075746572203e7d7d-technology-needs"><i class="fa-solid fa-computer" aria-label="computer"></i> Technology Needs</h2>
 <p>As a part of this course, you will need access to a laptop capable of connecting to the internet. If you do not currently possess such a laptop, the <a href="https://calpoly.getconnect2.com/" target="_blank">Cal Poly Tech Rental service</a> may be able to help you acquire one.</p>
 </section>
-<section id="disclaimers" class="level2">
-<h2 class="anchored" data-anchor-id="disclaimers"><i class="fa-solid fa-star" aria-label="star"></i> Disclaimers</h2>
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612073746172203e7d7d-disclaimers" class="level2">
+<h2 class="anchored" data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612073746172203e7d7d-disclaimers"><i class="fa-solid fa-star" aria-label="star"></i> Disclaimers</h2>
 <ul>
 <li>The instructor reserves the right to modify this syllabus if he deems such modifications academically advisable. Such modifications, should they occur, will be announced publicly.</li>
 <li>Alternate testing for exams will only be offered for conflicts arising from university-sponsored sporting events (in which case documentation will be required).
@@ -611,13 +617,14 @@ Note
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy

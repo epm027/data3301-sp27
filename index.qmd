@@ -6,7 +6,46 @@ fontsize: 14pt
 
 Welcome to the course site for DATA 3301 at Cal Poly, with Dr. Ethan P. Marzban! This page contains information for Sections S01/S02 and S03/S04, from Spring 2027.
 
-This is just the landing page - please use the navbar at the top to navigate to the appropriate pages on this site.
+
+## {{< fa chalkboard-user >}} Instructor
+
+| [**name:**]{.smallcaps} | Dr. Ethan P. Marzban (he/him) |
+|-----------------------------------:|:-----------------------------------|
+| [**email:**]{.smallcaps} | [emarzban\@calpoly.edu](mailto:emarzban@calpoly.edu) |
+| [**office:**]{.smallcaps} | 025-111 |
+| [**office hours:**]{.smallcaps} | TR 10 - 10:50am (in my office) and W 10 - 10:50am (over Zoom) |
+
+Feel free to refer to me as "Dr. Marzban-" you can also refer to me as "Doc" or "Prof," if you prefer. Please see below for email policies.
+
+
+## {{< fa building-columns >}} Lecture/Lab Information
+
+|   | **Lecture** | **Lab** |
+|:----------------------:|:----------------------:|:----------------------:|
+| **S01/S02** | **S01:** MW 3 - 4:20 pm in 010-0225 | **S02:** MW 3 - 4:20 pm in 038-122 |
+| **S03/S04** | **S03:** MW 4:30 - 5:20 pm in 010-0225 | **S04:** MW 4:30 - 5:20 pm in 038-122 |
+
+::: callout-caution
+## Important
+
+Please only attend the lecture and lab combination for which you are officially registered, as classroom seating is very limited. Thanks!
+:::
+
+::::: columns
+::: {.column width="50%"}
+[**Lectures**]{style="text-transform:uppercase"}
+
+Lectures will primarily be dedicated to learning and practicing conceptual topics, with some computing interspersed.
+:::
+
+::: {.column width="50%"}
+[**Labs**]{style="text-transform:uppercase"}
+
+Labs will primarily be dedicated to developing computing prowess, and will be more programming-focused than lectures.
+:::
+:::::
+
+## {{< fa building-columns >}} Announcements {#announcements}
 
 :::: {.callout-note}
 ## Announcements
@@ -14,12 +53,7 @@ This is just the landing page - please use the navbar at the top to navigate to 
 ::: {#announcements}
 
 ::: {.announcement}
-**November 23:** This class has not yet started - please check back for more updates!
-:::
-
-
-::: {.announcement}
-**November 23:** Placeholder
+**December 18, 2026:** Thanks for checking out this page! This course hasn't started yet - please check back in January for more updates. Have a great winter break, and see y'all next semester!
 :::
 
 ```{=html}
@@ -66,3 +100,94 @@ This is just the landing page - please use the navbar at the top to navigate to 
 :::
 
 ::::
+
+
+## {{< fa circle-info >}} Syllabus {#syllabus}
+
+Please [Click Here](https://docs.google.com/document/d/1xX6Dz2IqS9PCSYJC2mQSwNH1_OpWImj9E7qidMSohJs/){target="_blank"} (opens in a new tab) to access the syllabus for this course.
+
+The syllabus will be the guiding document regarding policies and information; please read through it fully.
+
+
+## {{< fa calendar >}} Calendar {#calendar}
+
+::: callout-important
+## **Note**
+
+Lectures and Labs are designed with the intention that you complete the assigned reading *before* arriving to class. You will likely feel lost if you do not do this!
+:::
+
+::: callout-note
+## **Textbook Abbreviations**
+
+- **VDS** = [***Veridical Data Science***](https://vdsbook.com/){target="_blank"}, by Bin Yu and Rebecca Barter
+- **LDS** = [***Learning Data Science***](https://learningds.org/intro.html){target="_blank"}, by Sam Lau, Joey Gonzalez, and Deb Nolan
+- **MDSR** = [***Modern Data Science with R***](https://mdsr-book.github.io/mdsr3e/){target="_blank"}, by Benjamin S. Bauer, Daniel T. Kaplan, and Nicholas J. Horton
+:::
+
+```{r setup, include = F}
+library(googlesheets4)
+library(gt)
+library(tidyverse)
+
+gs4_deauth()
+
+google_sheet <- read_sheet("https://docs.google.com/spreadsheets/d/1A8JUQ0_Po_nt4UKkrtOnRYzqRLaG7ii6IZ4yarcxi9k/edit?usp=sharing")
+```
+
+```{r}
+#| echo: False
+#| column: page
+
+google_sheet %>%
+  select(-Admin_Notes, -Day) %>%
+  mutate(Date = as.Date(Date)) %>%
+  gt() %>%
+  fmt_date(Date, date_style = 31) %>%
+  sub_missing(columns = c(Week, Reading, Topic, `Homework`, `Lecture`, `Lab`), missing_text = "") %>%
+  tab_style(
+    style = cell_borders(
+      sides = "right",
+      color = "#D3D3D3",
+      style = "solid"
+    ),
+    locations = cells_body(
+      columns = c(Date, Topic, Reading)
+    )
+  ) %>%
+  cols_align(
+    align = "center", 
+    columns = c(Week)
+  ) %>%
+  cols_align(
+    align = "right", 
+    columns = c(Date)
+  ) %>%
+  cols_align(
+    align = "left", 
+    columns = c(`Lecture`,
+                `Lab`
+                )
+  ) %>%
+  fmt_markdown(
+    columns = c(Week, Reading, Topic, `Lecture`, `Lab`, `Homework`)
+  ) %>%
+  cols_width(
+    Week ~ pct(4),
+    Date ~ pct(13), 
+    Reading ~ pct(14),
+    Topic ~ pct(15),
+    `Lecture` ~ pct(18),
+    `Lab` ~ pct(20),
+    `Homework` ~ pct(17)
+  ) %>%
+  cols_label_with(fn = function(x) {
+      janitor::make_clean_names(x, case = "title") %>%
+        toupper() %>%
+        stringr::str_replace_all("^|$", "**") %>%
+        md()
+    }) %>%
+  tab_options(
+    table.font.size = 15) %>%
+  opt_row_striping()
+```

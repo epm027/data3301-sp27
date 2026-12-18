@@ -8,9 +8,9 @@ website:
     left:
       - href: index.qmd
         text: "{{< fa house >}} Home"
-      - href: Pages/syllabus.qmd
+      - href: index.qmd#syllabus
         text: "{{< fa circle-info >}} Syllabus"
-      - href: Pages/calendar.qmd
+      - href: index.qmd#calendar
         text: "{{< fa calendar >}} Calendar"
 
 format:
